@@ -1,5 +1,12 @@
 This page describes the steps to run this lab:
 
+# Pre-reqs
+Vagrant - https://www.vagrantup.com/
+VirtualBox - https://www.virtualbox.org/
+
+# Vagrant plugin
+`vagrant plugin install vagrant-hostmanager`
+
 1. Clone this repository
 2. Go to the directory created by this repo (k3s-lab)
 3. Run `vagrant up`
