@@ -1,11 +1,19 @@
-This page describes the steps to run this lab:
+# Deploying Kubernetes less 5 (k3s.io) lab with vagrant/virtualbox
 
-# Pre-reqs
-Vagrant - https://www.vagrantup.com/
-VirtualBox - https://www.virtualbox.org/
+This project is to help anyone to start a Kubernetes cluster with ease to use as a lab and starting point.
 
-# Vagrant plugin
-`vagrant plugin install vagrant-hostmanager`
+## Pre-reqs
+
+1. Vagrant - https://www.vagrantup.com/
+2. VirtualBox - https://www.virtualbox.org/
+
+## Vagrant plugin
+
+```
+vagrant plugin install vagrant-hostmanager
+```
+
+## Instructions
 
 1. Clone this repository
 2. Go to the directory created by this repo (k3s-lab)
