@@ -21,7 +21,7 @@ vagrant plugin install vagrant-hostmanager
 4. Access https://192.168.197.9 to setup initial steps of Rancher (password and url)
 5. Import the 3 new created clusters (kluster1, kluster2 and kluster3):
 
-> 5.1 At Rancher UI click on Add Cluster button
+  5.1 At Rancher UI click on Add Cluster button
 
 > 5.2 Select Import
 
